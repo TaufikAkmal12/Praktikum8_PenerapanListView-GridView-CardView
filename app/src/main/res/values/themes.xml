@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.KabupatenKotaRiauApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Warna teks untuk item menu (overflow menu) -->
+        <item name="actionMenuTextColor">@android:color/black</item>
+        <item name="android:actionMenuTextColor">@android:color/black</item>
+
+        <!-- Warna ikon overflow menu agar tetap terlihat -->
+        <item name="android:textColor">@android:color/black</item>
+
+    </style>
+
+    <style name="Theme.KabupatenKotaRiauApp" parent="Base.Theme.KabupatenKotaRiauApp" />
+</resources>
